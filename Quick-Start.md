@@ -19,7 +19,7 @@ Toolbox Pro in **5 Minuten** einsatzbereit! ⏱️
 ### 📦 Option 1: Standalone EXE (Empfohlen)
 ```bash
 # 1. Download von GitHub Releases
-https://github.com/marius4lui/Compressor/releases/
+https://github.com/marius4lui/Toolbox/releases/
 
 # 2. EXE ausführen - Das war's! ✅
 toolbox-pro-setup.exe
@@ -28,8 +28,8 @@ toolbox-pro-setup.exe
 ### 👨‍💻 Option 2: Development Setup
 ```bash
 # 1. Repository clonen
-git clone https://github.com/marius4lui/Compressor.git
-cd Compressor
+git clone https://github.com/marius4lui/Toolbox.git
+cd Toolbox
 
 # 2. Dependencies installieren
 npm install
@@ -260,8 +260,8 @@ const supportedFormats = [
 - **Custom Presets**
 
 ### 📞 Support bekommen
-- 🐛 **Bugs**: [GitHub Issues](https://github.com/marius4lui/Compressor/issues)
-- 💬 **Fragen**: [GitHub Discussions](https://github.com/marius4lui/Compressor/discussions)
+- 🐛 **Bugs**: [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
+- 💬 **Fragen**: [GitHub Discussions](https://github.com/marius4lui/Toolbox/discussions)
 - 📚 **Docs**: [Vollständige Dokumentation](Home)
 
 ---

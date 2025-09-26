@@ -1,8 +1,10 @@
 ## 🏠 **[Home](Home)**
 
 ---
-
-## � **Hauptdokumentation**
+## 🔗 **Quick Links**
+- [📦 GitHub Repo](https://github.com/marius4lui/Toolbox)
+- [🐛 Issues](https://github.com/marius4lui/Toolbox/issues)
+- [💬 Discussions](https://github.com/marius4lui/Toolbox/discussions)� **Hauptdokumentation**
 - [📋 Projektübersicht](Project-Overview)
 - [🏗️ Architektur](Architecture)  
 - [🧩 Core Components](Core-Components)

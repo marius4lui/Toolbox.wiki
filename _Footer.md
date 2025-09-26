@@ -30,10 +30,10 @@
 
 ## 🔗 Externe Links
 
-- **📦 [GitHub Repository](https://github.com/marius4lui/Compressor)** - Source Code
-- **🐛 [Issues](https://github.com/marius4lui/Compressor/issues)** - Bug Reports & Feature Requests
-- **💬 [Discussions](https://github.com/marius4lui/Compressor/discussions)** - Community Q&A
-- **📥 [Releases](https://github.com/marius4lui/Compressor/releases)** - Downloads & Updates
+- **📦 [GitHub Repository](https://github.com/marius4lui/Toolbox)** - Source Code
+- **🐛 [Issues](https://github.com/marius4lui/Toolbox/issues)** - Bug Reports & Feature Requests
+- **💬 [Discussions](https://github.com/marius4lui/Toolbox/discussions)** - Community Q&A
+- **📥 [Releases](https://github.com/marius4lui/Toolbox/releases)** - Downloads & Updates
 
 ---
 

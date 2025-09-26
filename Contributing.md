@@ -57,11 +57,11 @@ Docker (for testing)
 ```bash
 # 1. Fork the repository on GitHub
 # 2. Clone your fork
-git clone https://github.com/YOUR-USERNAME/Compressor.git
-cd Compressor
+git clone https://github.com/YOUR-USERNAME/Toolbox.git
+cd Toolbox
 
 # 3. Add upstream remote
-git remote add upstream https://github.com/marius4lui/Compressor.git
+git remote add upstream https://github.com/marius4lui/Toolbox.git
 
 # 4. Install dependencies
 npm install
@@ -173,7 +173,7 @@ Screenshots, Logs, oder weitere Informationen.
 ### 🔍 Before Submitting
 
 **Checklist:**
-- [ ] Issue bereits vorhanden? → Suchen Sie in [GitHub Issues](https://github.com/marius4lui/Compressor/issues)
+- [ ] Issue bereits vorhanden? → Suchen Sie in [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
 - [ ] Neueste Version getestet? → Aktualisieren Sie auf die neueste Version
 - [ ] Console-Logs geprüft? → F12 → Console-Tab
 - [ ] Steps reproduzierbar? → Können andere den Fehler nachvollziehen?
@@ -363,10 +363,10 @@ const contributorLevels = {
 
 ### 💬 **Community Channels**
 
-- **🐛 Bug Reports**: [GitHub Issues](https://github.com/marius4lui/Compressor/issues)
-- **💡 Feature Requests**: [GitHub Discussions - Ideas](https://github.com/marius4lui/Compressor/discussions/categories/ideas)
-- **❓ Q&A**: [GitHub Discussions - Q&A](https://github.com/marius4lui/Compressor/discussions/categories/q-a)
-- **💬 General**: [GitHub Discussions - General](https://github.com/marius4lui/Compressor/discussions/categories/general)
+- **🐛 Bug Reports**: [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
+- **💡 Feature Requests**: [GitHub Discussions - Ideas](https://github.com/marius4lui/Toolbox/discussions/categories/ideas)
+- **❓ Q&A**: [GitHub Discussions - Q&A](https://github.com/marius4lui/Toolbox/discussions/categories/q-a)
+- **💬 General**: [GitHub Discussions - General](https://github.com/marius4lui/Toolbox/discussions/categories/general)
 
 ### 🤝 **Mentorship Program**
 
@@ -436,4 +436,4 @@ Egal ob es ein kleiner Bugfix, ein Feature-Request oder eine Dokumentations-Verb
 
 ---
 
-*Haben Sie Fragen zu diesen Guidelines? [💬 Starten Sie eine Discussion](https://github.com/marius4lui/Compressor/discussions)*
+*Haben Sie Fragen zu diesen Guidelines? [💬 Starten Sie eine Discussion](https://github.com/marius4lui/Toolbox/discussions)*

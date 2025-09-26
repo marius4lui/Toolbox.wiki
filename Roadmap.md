@@ -166,7 +166,7 @@ gantt
 
 **So können Sie Features vorschlagen:**
 
-1. **🔍 Suchen**: Prüfen Sie [GitHub Issues](https://github.com/marius4lui/Compressor/issues)
+1. **🔍 Suchen**: Prüfen Sie [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
 2. **💡 Vorschlagen**: Erstellen Sie ein Feature-Request Issue
 3. **🗳️ Abstimmen**: Upvote existierende Requests
 4. **💬 Diskutieren**: Beteiligen Sie sich an Discussions
@@ -230,11 +230,11 @@ Technische Überlegungen (optional)
 
 ### 💬 Community
 - **[❓ FAQ](FAQ)** - Häufige Fragen
-- **[🐛 Issues](https://github.com/marius4lui/Compressor/issues)** - Bug Reports
-- **[💡 Discussions](https://github.com/marius4lui/Compressor/discussions)** - Feature Requests
+- **[🐛 Issues](https://github.com/marius4lui/Toolbox/issues)** - Bug Reports
+- **[💡 Discussions](https://github.com/marius4lui/Toolbox/discussions)** - Feature Requests
 
 ---
 
 **🚀 Die Zukunft von Toolbox Pro wird von der Community mitgestaltet!**
 
-*Haben Sie Ideen oder möchten an der Entwicklung teilnehmen? [💬 Starten Sie eine Discussion](https://github.com/marius4lui/Compressor/discussions)*
+*Haben Sie Ideen oder möchten an der Entwicklung teilnehmen? [💬 Starten Sie eine Discussion](https://github.com/marius4lui/Toolbox/discussions)*

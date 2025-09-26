@@ -14,7 +14,10 @@
 #### 🔗 **Navigation & UX**
 - ✅ **Konsistente Breadcrumb-Navigation** in jeder Seite
 - ✅ **Verlinkte Sidebar** mit allen wichtigen Seiten
-- ✅ **Quick-Links** zu GitHub Repository, Issues, Discussions
+- **📦 [GitHub Repository](https://github.com/marius4lui/Toolbox)** - Source Code
+- **🐛 [Issues](https://github.com/marius4lui/Toolbox/issues)** - Bug Reports & Feature Requests
+- **💬 [Discussions](https://github.com/marius4lui/Toolbox/discussions)** - Community Q&A
+- **📥 [Releases](https://github.com/marius4lui/Toolbox/releases)** - Downloads & Updates
 - ✅ **Suchfreundliche Titel** und Struktur
 - ✅ **Mobile-optimierte Darstellung**
 

@@ -13,7 +13,14 @@ Diese FAQ-Sammlung basiert auf realen Benutzerfragen und Entwicklererfahrungen m
 ### ❓ Was ist Toolbox Pro genau?
 
 **Antwort:** Toolbox Pro ist eine professionelle Desktop-Anwendung für Bildkomprimierung und -optimierung. Sie kombiniert:
-- **Electron** für die Desktop-Integration
+- **Elec### 💡 Support & Community
+- **🐛 Issues**: [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
+- **💬 Discussions**: [GitHub Discussions](https://github.com/marius4lui/Toolbox/discussions)
+- **📧 Direkt**: Über GitHub Profile kontaktieren
+
+---
+
+*Frage nicht beantwortet? [💬 Stellen Sie sie in den GitHub Discussions](https://github.com/marius4lui/Toolbox/discussions)*ür die Desktop-Integration
 - **Express.js** für das Backend
 - **Sharp** für hochperformante Bildverarbeitung
 - **Modern Web 3.0 UI** für eine intuitive Benutzeroberfläche
@@ -90,14 +97,14 @@ Node.js: 18.17+ (LTS)
 **1. Für Endbenutzer (Kein Node.js erforderlich):**
 ```bash
 # Download Standalone EXE von GitHub Releases
-https://github.com/marius4lui/Compressor/releases/
+https://github.com/marius4lui/Toolbox/releases/
 # Einfach ausführen - fertig!
 ```
 
 **2. Für Entwickler (Node.js erforderlich):**
 ```bash
-git clone https://github.com/marius4lui/Compressor.git
-cd Compressor
+git clone https://github.com/marius4lui/Toolbox.git
+cd Toolbox
 npm install
 npm start
 ```
@@ -199,7 +206,7 @@ localStorage.setItem('toolbox-theme', JSON.stringify({
 **Workflow:**
 ```bash
 # 1. Fork & Clone
-git clone https://github.com/YOUR-USERNAME/Compressor.git
+git clone https://github.com/YOUR-USERNAME/Toolbox.git
 
 # 2. Branch erstellen
 git checkout -b feature/your-feature

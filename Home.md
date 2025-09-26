@@ -58,8 +58,8 @@
 
 ## 📞 Support & Community
 
-- 🐛 **Issues**: [GitHub Issues](https://github.com/marius4lui/Compressor/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/marius4lui/Compressor/discussions)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/marius4lui/Toolbox/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/marius4lui/Toolbox/discussions)
 - 📧 **Direkt**: Über GitHub Profile kontaktieren
 
 ---
